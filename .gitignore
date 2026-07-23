@@ -16,3 +16,5 @@ backup/*
 dev.cookies
 prod.cookies
 cookies.txt
+
+.docforge/
