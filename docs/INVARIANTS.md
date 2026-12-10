@@ -1,4 +1,4 @@
-> Note : les conventions racine du template applicatif (`INVARIANTS.md`, `README_DEV.md`, `Makefile`, `scripts/`) prévalent désormais pour le bootstrap, les scripts, Docker Compose et les fichiers `.env*`.
+> Note de portée : ce document fait foi pour le métier, l’UX et l’API propres à Pense-bête. Les conventions racine du template applicatif (`INVARIANTS.md`, `README_DEV.md`, `Makefile`, `scripts/`) prévalent pour le bootstrap, les scripts, Docker Compose, le `Makefile` et les fichiers `.env*`. Les variantes techniques ci-dessous sont conservées comme contexte historique tant que leur utilité n’est pas exclue ; elles ne remplacent pas les conventions racine.
 
 ---
 
@@ -14,9 +14,9 @@ status: "normatif"
 
 ## 0) Rôle du document
 
-Ce document fixe les invariants techniques, structurels, métier, visuels et ergonomiques du projet **Pense-bête**.
+Ce document fixe en priorité les invariants métier, API, visuels et ergonomiques du projet **Pense-bête**. Il conserve également le contexte technique propre au produit.
 
-Il sert de **source de vérité** pour :
+Il sert de **source de vérité propre à Pense-bête** pour :
 
 * l’infrastructure locale et serveur,
 * les conventions Docker / Compose,
@@ -26,7 +26,7 @@ Il sert de **source de vérité** pour :
 * la cohérence visuelle avec les autres applications existantes,
 * les consignes à respecter par Codex et tout autre agent.
 
-En cas de conflit entre une proposition de code et ce document, **ce document prévaut**.
+En cas de conflit métier, UX ou API entre une proposition de code et ce document, **ce document prévaut**. Pour le bootstrap, les scripts, Docker Compose, le `Makefile` et les fichiers `.env*`, **`INVARIANTS.md` à la racine prévaut**.
 
 ---
 
