@@ -1,5 +1,7 @@
 # MVP — Pense-bête
 
+> Statut : périmètre fonctionnel minimal de référence. Ce document ne constitue pas une déclaration d’achèvement ; la couverture automatisée existante n’en valide qu’une partie.
+
 ## Inclus
 - login utilisateur
 - administration Django pour créer les usagers

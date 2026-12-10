@@ -1,5 +1,7 @@
 # CODEX_START — Pense-bête
 
+> Statut : guide historique détaillé de réalisation, conservé pour ses consignes propres au produit et ses références visuelles. Pour une intervention actuelle, `CODEX_START.md` à la racine est le point d’entrée opérationnel ; la priorité documentaire indiquée dans `README.md` s’applique.
+
 ## 0) Rôle attendu de Codex
 
 Tu interviens comme **agent de génération et de modification de code** dans le projet **Pense-bête**.

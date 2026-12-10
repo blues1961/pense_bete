@@ -24,37 +24,53 @@ Pense-bête est conçu pour :
 
 ## Documentation de référence
 
-Avant toute modification du projet, lire les documents suivants dans cet ordre :
+Avant toute modification du projet, appliquer les références dans cet ordre de priorité :
 
-1. `INVARIANTS.md`
-2. `README_DEV.md`
-3. `docs/INVARIANTS.md`
-4. `docs/MVP.md`
-5. `docs/CODEX_START.md`
+1. [INVARIANTS.md](INVARIANTS.md)
+2. [README_DEV.md](README_DEV.md)
+3. [docs/INVARIANTS.md](docs/INVARIANTS.md)
+4. [docs/MVP.md](docs/MVP.md)
+5. [docs/CODEX_START.md](docs/CODEX_START.md)
+6. ce `README.md`
+7. [CODEX_START.md](CODEX_START.md)
+
+La [spécification fonctionnelle](docs/specification.md) décrit les exigences et les vérifications à effectuer.
 
 ### Rôle de chaque document
 
+* **`INVARIANTS.md`**
+
+  * contrat technique racine et source faisant foi pour le bootstrap
+  * conventions obligatoires des scripts, de Docker Compose, du `Makefile` et des fichiers `.env*`
+
+* **`README_DEV.md`**
+
+  * workflow d’exploitation et commandes courantes
+
 * **`docs/INVARIANTS.md`**
 
-  * source de vérité du projet
-  * règles techniques, structurelles, métier, UX et visuelles
-  * conventions Docker / Compose, Django / React, auth, API, confidentialité
+  * source faisant foi pour le métier, l’UX et l’API propres à Pense-bête
+  * conserve aussi des variantes techniques historiques utiles au contexte du produit ; elles ne remplacent pas les conventions racine
 
 * **`docs/MVP.md`**
 
   * périmètre fonctionnel minimal attendu
   * ce qui doit être livré en priorité
   * ce qui est explicitement hors MVP
+  * document de périmètre, pas attestation que toutes les fonctions sont livrées
 
 * **`docs/CODEX_START.md`**
 
-  * consignes opérationnelles destinées à Codex
-  * ordre de travail recommandé
+  * guide historique détaillé, centré sur la réalisation du produit
   * références visuelles vers les projets existants
-  * règles de cohérence à respecter avant de générer du code
+  * variantes conservées tant que leur utilité n’est pas exclue
 
-En cas de conflit sur les scripts, Docker, Compose ou les fichiers `.env*`, **`INVARIANTS.md` prévaut**.
-Pour les règles métier, UX et API propres à Pense-bête, **`docs/INVARIANTS.md` reste la référence complémentaire**.
+* **`CODEX_START.md`**
+
+  * point d’entrée opérationnel racine pour les interventions actuelles
+  * mandat synthétique reliant les conventions du template et les règles propres à Pense-bête
+
+En cas de conflit, la liste de priorité ci-dessus fait foi. En particulier, **`INVARIANTS.md` prévaut** pour les scripts, le bootstrap, Docker Compose, le `Makefile` et les fichiers `.env*`. Pour les règles métier, UX et API propres à Pense-bête, **`docs/INVARIANTS.md` fait foi**.
 
 ---
 
@@ -141,4 +157,4 @@ Ordre recommandé :
 
 ## Statut actuel
 
-Ce dépôt sert de base de travail pour construire l’application **Pense-bête** selon les invariants communs de l’écosystème existant, en particulier ceux repris du gestionnaire de mots de passe et adaptés au nouveau domaine métier.
+Une version de l’application est en production. `docs/MVP.md` décrit le périmètre fonctionnel minimal visé ; il ne vaut pas déclaration d’achèvement. Les tests existants couvrent notamment le filtrage par usager des listes Aujourd’hui et Achats, les endpoints d’intégration Dashboard et le bootstrap administrateur, sans établir à eux seuls que l’ensemble du MVP est livré.
