@@ -9,8 +9,7 @@ __pycache__/
 *.log
 *.bak
 # Backups base de données
-backup/*
-!backup/.gitkeep
+/backup
 
 # Conventions locales
 dev.cookies
